@@ -1,6 +1,6 @@
 # BIO-BUSTER Anmtigravity game
 
-FEATURES:
+# FEATURES:
 
 BIO-BUSTER is a 2d action platformer game where the player plays as a humanoid robot beating the enemie robots
 
